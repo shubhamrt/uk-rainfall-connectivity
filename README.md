@@ -1,4 +1,4 @@
-# UK daily rainfall connectivity, 1961–2020: network outputs and code
+# UK daily rainfall connectivity from 1961 to 2020: network outputs and code
 
 Data and code accompanying:
 
