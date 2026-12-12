@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "UK daily rainfall connectivity, 1961–2020: network outputs and code"
+message: "If you use these data or code, please cite the article below and this release."
+type: dataset
+authors:
+  - family-names: Tiwari
+    given-names: Shubham
+    affiliation: Durham University
+  - family-names: Turnbull
+    given-names: Laura
+    affiliation: Durham University
+  - family-names: Wainwright
+    given-names: John
+    affiliation: Durham University
+license: CC-BY-4.0
+keywords: [rainfall, connectivity, complex networks, HadUK-Grid, United Kingdom]
+preferred-citation:
+  type: article
+  title: "The spatial connectivity of UK daily rainfall contracted over six decades: A complex network analysis"
+  authors:
+    - family-names: Tiwari
+      given-names: Shubham
+    - family-names: Turnbull
+      given-names: Laura
+    - family-names: Wainwright
+      given-names: John
+  journal: "Journal of Hydrology"
+  year: 2026
+  doi: 10.1016/j.jhydrol.2026.137000
